@@ -19,7 +19,6 @@ jobs:
               python3
               python3-pytest 
               python3-pytest-cov
-              python3-six
 
     - name: Build and test
       run: python3 -m coverage run -m pytest -v -s

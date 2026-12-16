@@ -149,10 +149,9 @@ class Binson(BinsonObject):
             :param obj:
             :return:
             """
-            import six
             for field in obj:
                 value = obj[field]
-                if isinstance(value, six.string_types) and len(value) > 4:
+                if isinstance(value, str) and len(value) > 4:
                     if value[0:2].upper() == '0X':
                         try:
                             tmp = bytearray.fromhex(value[2:])

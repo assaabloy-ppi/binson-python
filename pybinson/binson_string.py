@@ -1,7 +1,6 @@
 """
 Dummy
 """
-import six
 from pybinson.binson_bytes import from_bytes_with_identifier, to_bytes
 from pybinson.binson_value import BinsonValue
 from pybinson.binson_exception import BinsonException
@@ -19,7 +18,7 @@ class BinsonString(BinsonValue):
 
     @staticmethod
     def instances():
-        return six.string_types
+        return str
 
     @staticmethod
     def identifiers():
