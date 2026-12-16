@@ -16,9 +16,8 @@ setuptools.setup(
     url="https://github.com/assaabloy-ppi/binson-python",
     packages=setuptools.find_packages(exclude=['tests']),
     classifiers=[
-        "Programming Language :: Python :: 2",
         "Programming Language :: Python :: 3",
         "Operating System :: OS Independent",
     ],
-    python_requires='>=2.7, !=3.0.*, !=3.1.*, !=3.2.*, !=3.3.*, <4',
+    python_requires='>=3.6',
 )
