@@ -1,4 +1,2 @@
-"""
-Test module for learning python packaging.
-"""
+"""Python Binson helper for CI and tests."""
 NAME = "pybinson"

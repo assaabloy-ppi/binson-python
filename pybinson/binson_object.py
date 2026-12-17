@@ -18,7 +18,7 @@ class BinsonObject(BinsonValue):
             dict_rep = {}
         # Convert native types to BinsonValue representation
         binsonify_dict(dict_rep)
-        super(BinsonObject, self).__init__(dict_rep)
+        super().__init__(dict_rep)
 
     def __eq__(self, other):
         if isinstance(other, BinsonObject):

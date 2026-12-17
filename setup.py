@@ -5,10 +5,10 @@ with open("README.md", "r") as fh:
 
 setuptools.setup(
     name="binson-python",
-    version="0.0.1",
+    version="0.1.0",
     author="Simon Johansson",
     author_email="simon.johansson@assaabloy.com",
-    description="A python imlementation of Binson",
+    description="A Python implementation of Binson",
     license="MIT",
     license_files=('LICENSE',),
     long_description=long_description,

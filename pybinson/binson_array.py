@@ -18,7 +18,7 @@ class BinsonArray(BinsonValue):
             error_msg = 'Value of type {}'.format(type(array))
             error_msg += ' cannot be represented as binson.'
             raise BinsonException(error_msg)
-        super(BinsonArray, self).__init__(array)
+        super().__init__(array)
         for i in range(0, len(self.value)):
             self.value[i] = binsonify_value(self.value[i])
 
