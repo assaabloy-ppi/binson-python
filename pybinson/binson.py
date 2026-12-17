@@ -22,7 +22,7 @@ class Binson(BinsonObject):
     def __init__(self, dict_val=None):
         if not dict_val:
             dict_val = {}
-        super(Binson, self).__init__(dict_val)
+        super().__init__(dict_val)
 
     @staticmethod
     def deserialize(bytes_rep, offset=0, check_trailing_garbage=True):

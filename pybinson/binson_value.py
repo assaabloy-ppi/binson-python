@@ -3,7 +3,7 @@ Dummy
 """
 
 
-class BinsonValue(object):
+class BinsonValue:
     """
     Dummy
     """
